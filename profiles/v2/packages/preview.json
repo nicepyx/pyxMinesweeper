@@ -1,0 +1,11 @@
+{
+  "__version__": "1.0.1",
+  "general": {
+    "start_scene": "0edb2818-9eb4-4d9a-8830-bf685f7922f7"
+  },
+  "preview": {
+    "current": {
+      "platform": "gameView"
+    }
+  }
+}

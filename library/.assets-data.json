@@ -1,0 +1,2380 @@
+{
+  "f555041e-ff3b-4ccf-abdd-9b92f60b572f": {
+    "url": "db://assets/minesweeper",
+    "value": {},
+    "versionCode": 1
+  },
+  "21c2f25b-ffea-4340-8a9d-6fc92cab4661": {
+    "url": "db://assets/resources",
+    "value": {},
+    "versionCode": 1
+  },
+  "cb391aa7-c246-403b-9ee5-cda315ea7daa": {
+    "url": "db://assets/scenes",
+    "value": {},
+    "versionCode": 1
+  },
+  "641ab41b-b129-4f3a-a2fa-cc78d346aafa": {
+    "url": "db://assets/scripts",
+    "value": {},
+    "versionCode": 1
+  },
+  "674761d6-a02f-4073-9a5c-8c74ec9a1d46": {
+    "url": "db://assets/minesweeper/Cell",
+    "value": {},
+    "versionCode": 1
+  },
+  "d51993aa-4a23-4bf6-8ff6-e39e6dbce22f": {
+    "url": "db://assets/minesweeper/Face",
+    "value": {},
+    "versionCode": 1
+  },
+  "775fce87-d569-4d74-8e57-73974bde3912": {
+    "url": "db://assets/minesweeper/Hint",
+    "value": {},
+    "versionCode": 1
+  },
+  "d64d5cc7-1ac8-4d97-9745-017bd4f871d8": {
+    "url": "db://assets/resources/arrow-puzzle",
+    "value": {},
+    "versionCode": 1
+  },
+  "0835e91c-129e-4961-9478-b807dbc7d1f4": {
+    "url": "db://assets/resources/minesweeper",
+    "value": {},
+    "versionCode": 1
+  },
+  "7566e9d5-c29d-47b1-a1e5-329338ba4fe6": {
+    "url": "db://assets/scripts/arrow-puzzle",
+    "value": {},
+    "versionCode": 1
+  },
+  "f04c4977-ee54-459c-84d1-27500fd1a179": {
+    "url": "db://assets/scripts/minesweeper",
+    "value": {},
+    "versionCode": 1
+  },
+  "37f7bdee-5657-497e-a783-ea41cbc80ed3": {
+    "url": "db://assets/resources/arrow-puzzle/config",
+    "value": {},
+    "versionCode": 1
+  },
+  "4cdfb144-c419-4911-84bf-a9f64e3397f5": {
+    "url": "db://assets/resources/minesweeper/Cell",
+    "value": {},
+    "versionCode": 1
+  },
+  "fa884750-5c75-4fd7-814a-60fc37975723": {
+    "url": "db://assets/resources/minesweeper/Face",
+    "value": {},
+    "versionCode": 1
+  },
+  "ca60210a-3180-4257-ac01-c76513642fcb": {
+    "url": "db://assets/resources/minesweeper/Hint",
+    "value": {},
+    "versionCode": 1
+  },
+  "b1aafa0e-6c92-49a2-829e-5ff85cb9d945": {
+    "url": "db://assets/scripts/LoadingScene.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "c119ffd7-47c3-4533-9612-df160d7b0879": {
+    "url": "db://assets/scripts/arrow-puzzle/ArrowPuzzleGame.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "c411f113-a12a-43c9-b475-aab52e8a6931": {
+    "url": "db://assets/scripts/arrow-puzzle/ArrowPuzzleGeometry.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "fde560a8-0d81-43b1-9cf3-6cffa0733e5a": {
+    "url": "db://assets/scripts/arrow-puzzle/ArrowPuzzleTypes.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "03c57b53-78ad-45e3-b24e-958959b8ff9d": {
+    "url": "db://assets/scripts/minesweeper/DigitalCounter.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "4538594d-a9e5-43f7-a28e-0a2ebbae9a73": {
+    "url": "db://assets/scripts/minesweeper/MineBoard.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "5e741523-a45b-4621-b598-358bc3076de2": {
+    "url": "db://assets/scripts/minesweeper/MineCell.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "f999ba60-ef54-4b32-a3a6-ad5d14a3adfc": {
+    "url": "db://assets/scripts/minesweeper/MineGameConfig.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "5f2b176e-7a6c-4970-a3e1-2bfaee743165": {
+    "url": "db://assets/scripts/minesweeper/MineGameTypes.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "dcd1752e-dfff-48f2-82c0-1af9237f1168": {
+    "url": "db://assets/scripts/minesweeper/MineHintSystem.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "bc3f9b97-e16e-4c45-9634-9117b9bc7002": {
+    "url": "db://assets/scripts/minesweeper/MineSweeperGame.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "f3aad35f-6fdf-45c2-b6a0-3b01d8a4bea6": {
+    "url": "db://assets/scripts/minesweeper/MineSweeperVisualAssets.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "0edb2818-9eb4-4d9a-8830-bf685f7922f7": {
+    "url": "db://assets/scenes/LoadingScene.scene",
+    "value": {
+      "depends": [
+        "2a43d08e-c0cf-416f-9df6-352ded2b6338@f9941",
+        "978c6dab-658b-467a-bd7a-41d9a00466a9@f9941",
+        "9181d9df-bcc3-4bd2-8d8c-8eb4c5fb80fb@f9941",
+        "9fe8c554-be73-425f-9e41-1c8954420c2f@f9941",
+        "d6256268-9d22-4673-9dec-19e51c3275ea@f9941",
+        "b0cafd66-a089-46c3-8c9b-830a4f972331@f9941",
+        "47eef80a-a37e-4b55-b92a-ce8e2e70c6cd@f9941",
+        "66a39138-09f7-4bc9-a1ee-3d1dfa6e4969@f9941",
+        "43a4d326-04a3-4923-9a17-4a8f63fbd08f@f9941",
+        "d6ad1557-3da3-494e-8ad9-f0c03d4500f5@f9941",
+        "8282c100-f60d-4b55-a818-48f010477388@f9941",
+        "668f36c8-ba74-47c6-8b04-540e12e5d30d@f9941",
+        "885bd605-2db3-4cb8-a052-f31396b1d930@f9941"
+      ],
+      "dependScripts": [
+        "b1aafa0e-6c92-49a2-829e-5ff85cb9d945"
+      ]
+    },
+    "versionCode": 2
+  },
+  "d82b90e2-b350-462c-93cd-9e7de9a83422": {
+    "url": "db://assets/minesweeper/Cell/cell_covered.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "766d0c59-4b27-429a-8171-f0054b8a3eee": {
+    "url": "db://assets/minesweeper/Cell/cell_exploded.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "19083db7-5c28-41a1-96fc-5ca61a6d2a83": {
+    "url": "db://assets/minesweeper/Cell/cell_flag.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "8d227db6-4b6e-40ac-906e-306edba91345": {
+    "url": "db://assets/minesweeper/Cell/cell_mine.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d05c3a80-b4c9-4cd4-aab9-a60a12ba6fe2": {
+    "url": "db://assets/minesweeper/Cell/cell_opened.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "8d227db6-4b6e-40ac-906e-306edba91345@6c48a": {
+    "url": "db://assets/minesweeper/Cell/cell_mine.png@6c48a",
+    "value": {
+      "depends": [
+        "8d227db6-4b6e-40ac-906e-306edba91345"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d82b90e2-b350-462c-93cd-9e7de9a83422@6c48a": {
+    "url": "db://assets/minesweeper/Cell/cell_covered.png@6c48a",
+    "value": {
+      "depends": [
+        "d82b90e2-b350-462c-93cd-9e7de9a83422"
+      ]
+    },
+    "versionCode": 1
+  },
+  "19083db7-5c28-41a1-96fc-5ca61a6d2a83@6c48a": {
+    "url": "db://assets/minesweeper/Cell/cell_flag.png@6c48a",
+    "value": {
+      "depends": [
+        "19083db7-5c28-41a1-96fc-5ca61a6d2a83"
+      ]
+    },
+    "versionCode": 1
+  },
+  "766d0c59-4b27-429a-8171-f0054b8a3eee@6c48a": {
+    "url": "db://assets/minesweeper/Cell/cell_exploded.png@6c48a",
+    "value": {
+      "depends": [
+        "766d0c59-4b27-429a-8171-f0054b8a3eee"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8d227db6-4b6e-40ac-906e-306edba91345@f9941": {
+    "url": "db://assets/minesweeper/Cell/cell_mine.png@f9941",
+    "value": {
+      "depends": [
+        "8d227db6-4b6e-40ac-906e-306edba91345@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "ffebb60b-dc81-418c-9a8f-621241a75857": {
+    "url": "db://assets/minesweeper/Cell/cell_pressed.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "19083db7-5c28-41a1-96fc-5ca61a6d2a83@f9941": {
+    "url": "db://assets/minesweeper/Cell/cell_flag.png@f9941",
+    "value": {
+      "depends": [
+        "19083db7-5c28-41a1-96fc-5ca61a6d2a83@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d82b90e2-b350-462c-93cd-9e7de9a83422@f9941": {
+    "url": "db://assets/minesweeper/Cell/cell_covered.png@f9941",
+    "value": {
+      "depends": [
+        "d82b90e2-b350-462c-93cd-9e7de9a83422@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d80705f1-8e5c-43ec-b9cd-f3c6569e4add": {
+    "url": "db://assets/minesweeper/Cell/cell_wrong_flag.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "9c4ccdff-5267-4be2-b5c4-e1cdd826db51": {
+    "url": "db://assets/minesweeper/Face/face_fail.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "766d0c59-4b27-429a-8171-f0054b8a3eee@f9941": {
+    "url": "db://assets/minesweeper/Cell/cell_exploded.png@f9941",
+    "value": {
+      "depends": [
+        "766d0c59-4b27-429a-8171-f0054b8a3eee@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e580743f-ffaf-4e69-b7ab-47997653bc3a": {
+    "url": "db://assets/minesweeper/Face/face_normal.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d05c3a80-b4c9-4cd4-aab9-a60a12ba6fe2@6c48a": {
+    "url": "db://assets/minesweeper/Cell/cell_opened.png@6c48a",
+    "value": {
+      "depends": [
+        "d05c3a80-b4c9-4cd4-aab9-a60a12ba6fe2"
+      ]
+    },
+    "versionCode": 1
+  },
+  "ffebb60b-dc81-418c-9a8f-621241a75857@6c48a": {
+    "url": "db://assets/minesweeper/Cell/cell_pressed.png@6c48a",
+    "value": {
+      "depends": [
+        "ffebb60b-dc81-418c-9a8f-621241a75857"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d05c3a80-b4c9-4cd4-aab9-a60a12ba6fe2@f9941": {
+    "url": "db://assets/minesweeper/Cell/cell_opened.png@f9941",
+    "value": {
+      "depends": [
+        "d05c3a80-b4c9-4cd4-aab9-a60a12ba6fe2@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "bf8940a0-0501-42e6-bb7f-f93f5e01af93": {
+    "url": "db://assets/minesweeper/Face/face_win.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d80705f1-8e5c-43ec-b9cd-f3c6569e4add@6c48a": {
+    "url": "db://assets/minesweeper/Cell/cell_wrong_flag.png@6c48a",
+    "value": {
+      "depends": [
+        "d80705f1-8e5c-43ec-b9cd-f3c6569e4add"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e580743f-ffaf-4e69-b7ab-47997653bc3a@6c48a": {
+    "url": "db://assets/minesweeper/Face/face_normal.png@6c48a",
+    "value": {
+      "depends": [
+        "e580743f-ffaf-4e69-b7ab-47997653bc3a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9c4ccdff-5267-4be2-b5c4-e1cdd826db51@6c48a": {
+    "url": "db://assets/minesweeper/Face/face_fail.png@6c48a",
+    "value": {
+      "depends": [
+        "9c4ccdff-5267-4be2-b5c4-e1cdd826db51"
+      ]
+    },
+    "versionCode": 1
+  },
+  "ffebb60b-dc81-418c-9a8f-621241a75857@f9941": {
+    "url": "db://assets/minesweeper/Cell/cell_pressed.png@f9941",
+    "value": {
+      "depends": [
+        "ffebb60b-dc81-418c-9a8f-621241a75857@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "034629c9-0ad5-4986-8228-ccbd15d25890": {
+    "url": "db://assets/minesweeper/Hint/hint_mine.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d80705f1-8e5c-43ec-b9cd-f3c6569e4add@f9941": {
+    "url": "db://assets/minesweeper/Cell/cell_wrong_flag.png@f9941",
+    "value": {
+      "depends": [
+        "d80705f1-8e5c-43ec-b9cd-f3c6569e4add@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1e1ae1bd-9106-417f-99be-0b098066ac98": {
+    "url": "db://assets/minesweeper/Hint/hint_risk.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "e580743f-ffaf-4e69-b7ab-47997653bc3a@f9941": {
+    "url": "db://assets/minesweeper/Face/face_normal.png@f9941",
+    "value": {
+      "depends": [
+        "e580743f-ffaf-4e69-b7ab-47997653bc3a@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "237d40d8-222b-4f3e-ba5a-37a197106f86": {
+    "url": "db://assets/minesweeper/Hint/hint_safe.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "9c4ccdff-5267-4be2-b5c4-e1cdd826db51@f9941": {
+    "url": "db://assets/minesweeper/Face/face_fail.png@f9941",
+    "value": {
+      "depends": [
+        "9c4ccdff-5267-4be2-b5c4-e1cdd826db51@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a07cf82d-f572-421c-92f6-6af03550d615": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_16_Organic.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "bf8940a0-0501-42e6-bb7f-f93f5e01af93@6c48a": {
+    "url": "db://assets/minesweeper/Face/face_win.png@6c48a",
+    "value": {
+      "depends": [
+        "bf8940a0-0501-42e6-bb7f-f93f5e01af93"
+      ]
+    },
+    "versionCode": 1
+  },
+  "034629c9-0ad5-4986-8228-ccbd15d25890@6c48a": {
+    "url": "db://assets/minesweeper/Hint/hint_mine.png@6c48a",
+    "value": {
+      "depends": [
+        "034629c9-0ad5-4986-8228-ccbd15d25890"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1e1ae1bd-9106-417f-99be-0b098066ac98@6c48a": {
+    "url": "db://assets/minesweeper/Hint/hint_risk.png@6c48a",
+    "value": {
+      "depends": [
+        "1e1ae1bd-9106-417f-99be-0b098066ac98"
+      ]
+    },
+    "versionCode": 1
+  },
+  "93ab5411-0ec3-4b91-bfec-e2e611ce1913": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_18_Horse.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "034629c9-0ad5-4986-8228-ccbd15d25890@f9941": {
+    "url": "db://assets/minesweeper/Hint/hint_mine.png@f9941",
+    "value": {
+      "depends": [
+        "034629c9-0ad5-4986-8228-ccbd15d25890@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "bf8940a0-0501-42e6-bb7f-f93f5e01af93@f9941": {
+    "url": "db://assets/minesweeper/Face/face_win.png@f9941",
+    "value": {
+      "depends": [
+        "bf8940a0-0501-42e6-bb7f-f93f5e01af93@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "129a3673-999d-42f0-9b93-a3df030c76d7": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_1stlevel.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "34789c26-2b56-4a7e-a700-cbb0c9aeda8c": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_205Droper.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "1e1ae1bd-9106-417f-99be-0b098066ac98@f9941": {
+    "url": "db://assets/minesweeper/Hint/hint_risk.png@f9941",
+    "value": {
+      "depends": [
+        "1e1ae1bd-9106-417f-99be-0b098066ac98@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "4511b7b5-bf3f-4b45-b2be-03358a2b4b9f": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_243Organic201.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "237d40d8-222b-4f3e-ba5a-37a197106f86@6c48a": {
+    "url": "db://assets/minesweeper/Hint/hint_safe.png@6c48a",
+    "value": {
+      "depends": [
+        "237d40d8-222b-4f3e-ba5a-37a197106f86"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2cc59a58-f578-47a7-8127-ffc3f6056998": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_2ndlevel.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "237d40d8-222b-4f3e-ba5a-37a197106f86@f9941": {
+    "url": "db://assets/minesweeper/Hint/hint_safe.png@f9941",
+    "value": {
+      "depends": [
+        "237d40d8-222b-4f3e-ba5a-37a197106f86@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "4266b379-e6e6-4e2c-93ae-5a9bc9c7f142": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_4thlevel.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "e33d419d-f241-4ac4-a6b3-b04b6322a1ed": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_72_AirBalloonAG.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "30a49bb3-1d72-4dae-8a7e-d2bfc4a4662f": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_7thlevel.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "922562bd-085c-4e33-a6ad-10120d1f6e5e": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_AbstractFish261.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "ddac1b2d-ad94-49db-98a5-f66c83a620cc": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_AbstractFlower266.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "1aa69753-dfa6-410f-b760-d04ba4688568": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_AcronFahim.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "27e85556-869e-4b24-a2d0-e71fd62e23fa": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_AcronFahimHalf.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "a61200f3-8e9f-4d7d-90cd-7594d885602c": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_AlarmClock.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "5c17d44e-1e7c-4e2f-8981-faa0306ab294": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_AmongUS.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "44996e17-f77e-463a-95ef-97563b8a6fd0": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Angur.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "b74e8641-e458-4810-a75c-cc3b7ac2bb1f": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_ArmadilloAL.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "8302155d-e640-40d3-9ee1-ff5fc5d6589e": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Astronaut.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "62715341-8038-4ab0-bee6-ef6c4abe8639": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Avocado.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "9bdd6edc-24f7-44cd-b284-e4a1b2f5aac6": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_AvocadoOrganicSH.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "6ee0272d-28d9-4142-a325-b6b44b1029a4": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BabyDino.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "9e14f43b-e6ef-4093-bd83-6cd91aa1c3d0": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BadgeRed.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "62f20920-b8eb-4b15-8de0-8b22c44059aa": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Baloons.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "51a50f12-e984-462e-b7bc-6a898865bfe2": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Bat162.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "2f92f310-5c12-442f-9fd2-2e7ffd4596d4": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BeachBall6.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "c2f44d2d-53a9-48a6-8ed9-0835362f78ab": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Bee.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "16d7c42b-f2a2-499a-b000-ebcd52af9e0d": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BeeYellow.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "b05b69c9-8ade-42e4-9896-78941028a0fd": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Big44.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "0ec9af5e-b58a-451a-80f6-312b95bbb212": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Big54.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "cf83d627-24a8-47d2-b185-2a0489fb82bf": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BigBell.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "10468ad7-e549-4ff7-8495-d6f3653a7442": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BigCat.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "b56b994c-837f-4549-babd-e65d1d9d4b1e": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BigDog.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "ad2d0486-b757-4c64-8971-28854ac5bcf6": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BigDragon.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "55153797-783e-418c-86c7-04e7b9dad052": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BigFrog.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "b75889f8-705a-4abf-b3a2-c0092b53ae14": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BigGhost.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "04502a66-9aa4-4263-a979-6974ac861b18": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BigHat.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "c9592b02-761d-4b86-8c8b-4abe10d901f7": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BigJug.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "9dd2bd56-ff38-474d-a321-7db557553ece": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BigPencil.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "9c22a693-7f04-455a-8c15-8dd3556875e5": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BigPitcher.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "258e782d-ae1e-41c0-b8c5-422997b234e9": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BigRat.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "f5bdabcc-8b80-431d-88b9-2653fe024b8d": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BigSeal.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "e2ef86b7-ecac-4f57-973c-26ab5b8b01c6": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BigTree.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "ba0b6dc0-0b28-441f-aa10-cbfae5c3ba1a": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BigTrophy.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "c8cabc8c-93f2-454d-b65e-4eb8d22cb401": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BillfishOrange.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "6269c5d8-0798-4539-869b-ba1f90c523cc": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Blender.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "85da218e-4dca-41ed-a332-56a1a06bf1ac": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BlueBirdKK.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "cdb4001b-075f-4384-8e97-d10f7f2d8744": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BlueYellow.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "f3628abd-4dcb-4a72-8c42-f2fac17ba942": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BombBlue.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "3baa4cbc-433d-46e3-ba3e-5f895b153644": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Bottle164.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "b967e935-6614-49ed-a687-b8d175748feb": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_BowlingPin.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "d3679c4a-3993-47ea-ae53-9a86e1754e9f": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Broccoli.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "7cd9dbb5-63a8-4476-b969-99d40a889688": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Burger.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "29a76deb-4509-4043-8d5e-54c65932052e": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Cactus.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "9374b03b-bb1b-4e7d-a5fb-ddc4a7a9ac78": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_CactusUDouble.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "13f62454-6e24-49d6-bcb7-083a928f443c": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Camera.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "140a20eb-5285-4972-be21-30319c84d65d": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Candle.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "216bddbe-92a3-4ab1-88fc-e16190d2e4ce": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_CandySoB.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "5c8885e6-6f24-4334-95ba-bf5b7042401e": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Capsicum.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "a83cc58f-8311-46df-8da4-5cb321f9e0ea": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_CatHead.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "cbfca2dd-ffd1-4b1e-9db5-c71ec02af15e": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_CauliflowerGreen.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "c0806bb5-2fe2-441a-9dc9-fecf434522c8": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Cheese.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "472739ac-bac0-47fb-8561-5a824d65fb18": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Chicken.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "a2dff47c-f241-457a-b1f5-ce3852d29024": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_ChristmasHat.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "a30087ea-a023-4bf1-ae46-dd1086da164d": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Circle.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "ed65aa2a-c252-438e-84bc-64d472fdc5c2": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Circle134.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "3e9053ec-4d57-4709-9afd-6c249930acad": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_CloudDoodleN.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "4802ecb4-d37b-43ca-9e6a-76898ab40f24": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_CloudThunder.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "6c295864-7a45-4a01-8ef0-8129670d4ffa": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Coconut.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "55874c22-4ffd-46cd-ac03-e78d6c5c820b": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_CommodeLux.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "01a00b15-de6b-4445-aee2-a47ecb567481": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Corn.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "f3b35757-b985-423d-936f-c82d6e159121": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Crab264.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "1af70f2f-a1fd-44f8-87db-5b3e7c36cb06": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_CrossaintYellow.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "9706e328-f983-4767-91b1-a7dab2f45cf0": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_CrownRYB.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "fc1284c0-d7a8-4d84-86ef-dfd494f74fec": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_CupCake.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "5443f3df-c6c8-43c3-873e-774748bd23da": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_CupOfTea.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "26286478-5455-4874-be75-760872ba07ed": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_DancingBird.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "da603d79-4056-4ac7-a4f4-7e696aeb0530": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_DholTobla.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "f1e4792a-1bbe-479e-be65-ed2476e904b8": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Dollar.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "b02d1a13-0b6d-4fd3-9fb3-b3b95c6352d6": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_DollBrownY.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "bd92e1b2-0997-481d-9fa1-5f11c5ee4c6d": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Dolphin.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "f5943c35-a2ff-4e91-94fc-40af4bc55881": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Doodle153.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "cefdd650-b5d1-462d-a175-d614f4429808": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Doodle167.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "386e7fa4-7501-45ea-b6a2-9700cc4d2e5b": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Doodle173.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "9978f7a5-1f6b-4e92-beeb-17ece76c90b8": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Doodle183.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "f4611f10-7077-4ba9-a314-cd37edf730c1": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Doodle192.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "5a53e1bc-e941-48ae-97f2-51e101e19c59": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Doodlelines243.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "39b3c932-55b8-4966-8679-0f3cb84291aa": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_DoubleBoat.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "df5adfe2-a8cf-4550-9257-9e63d23f4624": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_DoubleMaskRedBlue.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "3fe60562-9133-4471-894c-89d8e0a2f1f4": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_DoubleTomato.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "1d807c23-77c5-4db4-884d-058d0dbfdfee": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_DoughnutRT.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "e771b9db-ad43-4bd9-88a2-102f3b1ba88b": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_DQLight.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "ce44da65-d74d-47fb-bc24-5dd52018f6f8": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Drumstick.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "ef7dbf05-2945-48ab-8256-42b596eb754c": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Duck116.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "4df95d23-3962-47b2-a8f1-8111295a8e7b": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_EagleHead.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "fa26dc40-b423-4820-97f5-0e81de44a868": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_EggHalf.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "9cc4791a-1575-4bd1-9eed-c0ed978882d5": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Eggplant.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "cbb649a8-3c9a-43b6-b663-29dcc18cf64e": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_EggposeSingle.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "59a24f6b-233f-4795-a7c8-cf132dfa2ea2": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_ElephantHead.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "55617d93-f765-4401-b257-1648e4153243": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Feeder.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "cceaf380-fd97-4d18-a501-7b6ed8c411fe": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_FemaleChul.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "548c5791-34d4-4a6c-bfdc-7e2da89e4b2e": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Fire.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "8e53c83a-098c-4e42-9522-48f3657e972f": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_first15O89.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "bcc2a0eb-22b9-4e24-8a36-75bd11540911": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_FishNet.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "524594f8-ba58-4126-a83b-223bc4b97ba1": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_FiveLeafGreen.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "26ef76d0-20a0-4581-8cfa-ab6f2977b06c": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_FootstepRT.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "51b8cc76-4018-40ac-b604-23246f2bb127": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Fox.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "fb8506fe-0b94-4fc5-9488-211a31334814": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Ful.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "0d782de4-c5f0-48c4-aff9-097f4f1dcce3": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_GasCylinder.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "9caaca3f-09ec-4239-9665-138810082d7d": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_GiraffeToy210.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "eb7205e8-8a3f-468d-b437-58ef1e1f8396": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Gladiator.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "0f794bdb-147e-4992-9b60-43510a1509f5": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Globe.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "751a1cc6-f623-41e0-a53c-ba43420945a3": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_GoatHead.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "87a4160e-f28f-48de-9658-74891f299e63": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_GoldFish.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "79479a7b-7ba7-4d5c-8fc2-4fe2bcf06cd5": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Granade.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "2721c7b6-6ae5-4572-bb20-301370488998": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_GreenStarBall.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "e187d26d-1d6f-4546-a391-49c9a033b1da": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_HalfPapaya.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "80e04f17-83ed-4795-b384-1c8e88b4d5c4": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Hamba.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "a630cdf4-e30b-49b8-9287-a9b2bf086239": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_HammerC.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "cea3cfa1-d3b9-4d35-baf9-f877d2926a7a": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Hand.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "72322ca0-ca12-4e3c-b541-36cc3a94bd54": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_HandMic.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "0fbbafbb-6003-411c-8d50-19a0f4bcbef4": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Handwash194.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "01944c3a-b982-41a4-bf63-27e6ab898d1b": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Hariken99.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "2f184180-d637-42ef-8ed2-323f5b490a5f": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_HelmetRed.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "d808172d-f43e-4a5d-8465-283976cd0482": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Hotdog.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "6b09ce2b-714c-4c52-b72f-bf65859df0bb": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_HouseRBY.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "31ed009b-a6b8-44b0-8df4-0ffd447b98b6": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_InkBottle.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "5b590043-1829-48c6-80c6-56a0a6bc3882": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Jhal.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "693d0ede-3c52-46f4-a7d1-02fc062971a3": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Juice.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "75754f43-bf08-4c11-895f-2e174752cf0c": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Kangaroo.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "a0cfeeb3-5831-46a3-85c7-aa9a73656115": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_KatBirali.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "648d50ee-a07f-4ed6-ab4d-8e612abf0681": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_KiteKitelej.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "39c16bc9-b68a-4a18-b050-9bdcd1ea6041": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Korganic93.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "8644422c-0642-4d7a-bfea-d603e4a87ec9": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_LadyBugOK.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "498202fc-7e3c-4371-8d42-094d27025fcf": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Lamp.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "32984051-d030-4ad9-8590-d698724c3ae1": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_LanternHariken.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "7fcaf8ce-c0bd-4e59-8370-37fddd9155ee": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_LatimRYB.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "a2c9cc43-85de-40a8-8862-c727eeb950b2": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Leaf.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "502446de-2cb9-432d-aec4-8e48f4388535": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Light.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "2789bce8-90cb-4e3b-bc2c-6020c734a059": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_LionKing.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "81144102-b33c-4677-84ff-a47f99cb6d84": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_LipSmall.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "d9574fcc-2ad6-4e9a-a45b-687e97224fd3": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_LipstickLL.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "3c51d503-d074-4644-b00f-b87d1a85d452": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Lizard.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "08fbf092-28d3-45ff-a491-dc59cec36726": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Lobster99Hand.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "f63c44b7-95d7-4c68-8bd9-f2e5651da049": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Lock.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "488d88b5-a4af-4833-8d9e-582c7295665f": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Lotus.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "e6a2b16f-6b60-472b-b40e-1a0035299855": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Love.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "d0a540ec-e25e-43d4-acb8-5a24094b0847": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Magic_Lamp.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "3cebc124-86f9-4eb7-9198-c648045f017d": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_MagnifyingGlass.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "46e6243d-6304-4748-a293-c85a70425b8a": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_MailboxWestern.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "09951bdf-5066-493c-b5c0-5e4dca97eb35": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_ManHead.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "ba888b18-32bc-427f-903b-94eb48198d0e": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_MaskFeather3.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "1f47db04-c832-40cb-90ad-111c0bec8ae0": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_MeatCut.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "8644604b-d0c1-431b-a407-d32f7b2abc68": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Medal265.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "75d8a648-aa3f-4abb-a373-11555ea1e984": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_MermaidGirl.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "b3ee5238-eff3-4893-818d-2bc02da22415": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_MinionA.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "2c09f560-562f-4b09-9230-aa3c19c5a446": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_MonkeyFace.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "3a2a2be0-378e-4133-9109-130f5a6c4154": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_MonsterBlue.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "ffa81fe5-7555-40ce-8a64-9820262f7435": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_MoonBlueGreen.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "d6eec4c6-1dd4-4c39-832f-0335c481395a": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_MoshalPro.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "b9cc0d08-c646-4080-8ef0-9d0e086f1db4": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Mushroom.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "0589df19-ca4e-4be5-9b3d-278f62b27c04": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Octopus.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "45459b35-16fd-4e56-b3da-950bba088a38": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_old13.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "001df0a0-f217-4b19-9b6e-9f4318395dbd": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_old14Organic.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "625486bc-e946-4bd5-be56-baf3a7a2faf3": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Old2Circle.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "89fb9717-0b91-44e0-9568-7e10219bb98e": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_old8Square.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "c93ed0b5-c1ad-4f2b-95ec-8461e4331cdc": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_oldCarrot.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "4f700729-5426-41f4-b225-039ab9836f0f": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_OldFish.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "28390864-f4d5-4c13-b8af-d4abc0f7baf2": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_OldOrganic19.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "b4ad1849-5cae-4404-b4f2-e496464e9293": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_OldOrganic28.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "836a76d5-1a79-4116-9d32-4ef3c1a6ed3d": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_OldOrganic75.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "f0ecb873-aef7-4fba-89b9-9de21aa4c522": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_oldPenguin.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "0743f427-1022-4eb7-b095-d61170a44c79": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_OldRabbit.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "0e6668f8-9af8-4109-87fe-6a566c52cee5": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Old_IceCream.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "95918c34-dec5-4eb1-b869-ee90c03cb192": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Old_Mango.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "d5ac4c34-d7ba-49dc-981e-226c410f74c5": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Old_Organic32.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "29e86df0-a9af-4c30-b047-2a30aa5912ac": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Old_Organic34.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "7e23c279-fec1-4787-98a7-c1a9d39984ed": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Old_Parrot.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "b013ac48-0ba8-4403-a85b-94d4e16175ee": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_OpuAirplane195.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "c90c5396-1c18-4201-a946-92fdd2f52fb1": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_OpuCanonC.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "667e0870-b678-4c7b-86a5-d271c866fe8e": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_OpuCone.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "beacdde9-7c4c-4328-b5c3-02b8769d0ef0": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_OpuHorin.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "11377d7d-0e84-4b26-bc08-927ba5a6c977": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_OpuLobster.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "e5af9382-6f3e-4de4-8c41-d247c059526b": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_opuO95.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "0bec19fb-d39f-465d-946b-f71db42143c6": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_OpuPakhi.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "da6d1a5b-3aa2-4afd-a79d-e90383cbdfc2": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_OpuRedCar.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "f138f399-ef27-482b-bb4a-db514e997aa3": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_OpuShip.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "275b0c4c-24a2-494a-88fa-bb51e5cad8fc": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Opu_Cat.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "ecf1f422-c382-411d-8ceb-a655586313e0": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic100.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "e5e8d0ae-b0a1-43ed-9ccf-4877b989ddc1": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic101.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "575f32da-1e1b-4ae2-be28-2066e034821a": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic103.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "760e4698-3133-4b18-b0ae-2973093ff8a7": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic108.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "71cc089b-5f5d-4182-b2df-0191d1066ca3": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic110.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "b812f637-5e1e-4590-9f3a-0db629578112": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic111.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "3cd7b3ed-c9e4-4552-b3d4-868722f62b14": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic117.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "877d3008-62bb-49ff-8cb3-d75b4b47ffe1": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic120.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "0036a7a2-5c79-4a81-b8ad-db5fa6427344": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic129.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "70bf058b-2236-40e8-9f65-87867d879858": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic130.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "4632652a-256a-46c2-b47b-265e7e940705": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic131.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "dd1904a7-8a3a-4a6e-ba6f-89957103334b": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic135.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "0ad481d0-7288-4407-a8e8-5d359fd6b58f": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic137.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "297d23f5-e531-46f3-a6cb-d6b60c431906": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic141.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "7c113e0d-a280-4d31-9608-e57434c00847": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic142.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "23b2e371-19e4-45b7-8969-fbc9f5f9456b": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic147.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "c91efc67-f180-41c5-9e8c-881954288f1f": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic157.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "664eb639-7d78-49ef-a676-1be2d857a09d": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic169.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "a5d5b81c-bbea-4869-88c9-49587b8a6ec3": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic172.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "9571dc1a-738d-4191-ab9f-4102c185b61c": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic176.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "873f2a43-7c01-438b-9ec8-73d06c0a913d": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic180.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "a65156c5-8178-4d7c-a477-8a4ae5ecc440": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic189.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "aee98ae9-88e1-479a-854a-230a85bd9378": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic190.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "289a28c7-d0e4-4aa2-b51d-14c9838e2921": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic219.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "b9f9a3ad-4261-4ba6-a482-c44fe877679d": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic37.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "5a4838fa-d23c-4c18-ac0c-a408962495a6": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic40.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "4f14eefa-d3a9-487a-8798-f114a641b596": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic41.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "87467a3f-eaf2-4b65-bc93-413ead84077d": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic43.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "24b108c5-b571-4db7-a9af-3a3453d94f5c": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic48.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "c86eb189-7b00-4254-bcac-0078de47dd28": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic49.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "b9e5053f-c253-4fd0-b49a-6dafd3b6d32e": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic51.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "66068def-9992-437b-a6cd-77110d752c57": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic59.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "49271482-ea04-4313-8412-d4a03c2166fd": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic67.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "a1bf0691-e657-43be-bc64-357e57f89984": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic73.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "a0457c8a-7ed0-4267-b0b6-b360f6943bb9": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic97.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "3b8358ab-418c-4d39-b372-13a628614a5d": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_OrganicDouble78.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "9b5e8d8b-640a-474d-8fee-7b6d1b1ca9f8": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_OrganicEasy.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "43de04ae-d557-4409-87dd-d6f45fb8b887": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_OrganicFeatherLarge.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "125d8d5e-2261-4e95-bd05-7338e2a382a9": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_OrganicFlowerA.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "08da9e9e-75fb-4b47-aebf-ea470543f6c8": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Organic_U71.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "cbf1987f-23d5-49a3-a6e0-6afeff162155": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Owl.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "c280b280-caa7-4208-9617-c8f883423a8e": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_PaintBrush.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "2bbf0ade-e076-49c3-910b-0e23fb70b6d1": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Panda.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "4a50df3a-d1b6-4361-9d3a-e2dc7b7b667c": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Papaya.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "b80709b7-36d1-4c85-86f4-47cc9b37f335": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_PaperFan4C.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "58a470f3-d661-45f5-a543-75812fee9521": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Parrot.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "f4af1cd1-63be-4e51-924b-81ca4c1e9ded": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_PatiHash.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "092d25e8-9baa-461b-9931-31e78d7efe2a": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_PeacockM.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "0bb622bd-9006-43b1-8c75-4cbc1c4f9bed": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Pears.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "ad2dff2d-9354-4c09-8ac9-376147818f88": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_PigeonKobutor.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "526998ff-741f-4b0e-829c-fe4dfebb0130": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_PiggyBank.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "a24e8287-4553-446c-b936-f9c2c6f58974": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Pineapple.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "54dcce2e-15a5-4618-ac09-d9e4ec869ec6": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_PineappleBlue.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "abd24bfc-42ea-4a80-b1d2-f34977cba8f8": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_PirateFlagOK.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "7206f162-d7f6-42d9-833e-cf30e0140bc7": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Pitcher.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "f7126cf7-4f0d-4948-a779-76c292b5ad9a": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_PizzaSlice.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "1cd604c5-26ba-46df-a345-9c8663660e17": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_PopcornRY.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "181f18ba-d020-45f3-a9f5-6e241c9a7a2e": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Projapoti.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "a6ff3f40-68af-4a62-9549-6efab63c9871": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Pumpkin.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "3b41a049-c251-4188-97ea-d982d78dd5c8": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_RedTreeFH.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "52dcad04-2986-4d1d-bc46-87ecb4fdf873": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_RedWhistle.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "0f3c3351-6490-4685-9746-470ee3221278": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Ribon.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "520f2153-7557-4471-bdbf-5d8d36185703": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Roast.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "cbb05857-58cd-44f2-9ed7-a13fabe03bc6": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Rocket.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "44a82ebe-dde7-4ad3-9ec1-3acb9e51b5a9": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_RocketHard.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "1e271b5c-79a0-4a81-b83b-57bab616d719": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Rose.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "e8f6bca6-0073-42d5-9ae2-905a22ae1d55": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_SandClockBlue.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "f9bf35ce-7559-4424-9aae-cceabcf6431c": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_SausageOK.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "f0bf9d23-dc1b-4733-b6cd-2f826d9d86bd": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_ScorpionFH.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "fc33feb2-f723-458e-a5db-84424d2a0a8c": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_SeaHorse.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "17876191-738d-4ce9-9965-2f93a4d432e4": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Shape50.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "32dd5042-be52-44cf-8e03-0886410a0003": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_ShapeBird.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "afc03152-255a-4554-88d7-e0ac5683f757": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_ShapeGramophone.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "06245d70-e043-4c0c-be8b-f89912cdffde": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_ShariganOK.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "38d0802a-f785-4f06-a852-d7efc417e9d5": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Shoe.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "b644a6a0-f6f4-4878-9461-c65f1f831235": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Shuvo.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "b3b9bdf7-c4e1-4e64-a7b6-874bb5e862b4": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Simple.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "8a09383b-3764-4d63-9446-784621d86a42": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_SingleLeaf.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "b9ce4a53-e88e-473d-b804-9db7c93c751a": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Skull.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "a83a2840-c8f2-4ae2-91f7-4b246c8a0b07": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_SlotBrown.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "384086d0-9791-4f5c-b3c4-ab6f007f1589": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Small_Organic55.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "7a387572-7519-41df-9725-1fb39d267158": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Snail.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "d761c6c8-9594-4712-9035-2c17542b21f0": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Snowman.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "3cbd1e81-2b15-40e2-a09c-b93089f5882a": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_SpiderManMask.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "e3b4e849-99d6-4bcd-bc5c-a0565183497f": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_StarBig.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "d2a946d0-289f-4707-90f0-f9bf65a6ac27": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_StarryNightOpuLa.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "6fe424f2-e9d7-47b3-baf9-0d0ae41bca11": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Strawberry.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "4afe7ec8-eacc-4eec-a2df-bb7e8003fd4d": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_SunBigOpu.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "34158f19-299f-4f15-bc9a-ad732bd8feb2": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_SunflowerF.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "03613190-ae0c-455a-91f1-b3e49a5eec9e": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_TableFan4Pakha.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "246382cd-db2b-42d2-8784-1048703e995f": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_TableTennisBatBall.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "7a6ff6c7-2f39-41d0-85f1-ead6e6b838d5": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_TacosRT.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "d5e77445-95f2-49b1-bc4d-d376accc6998": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Telephone.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "848dec06-eaff-4fb0-b1ca-5b48dda6df4b": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_TestubeBlue.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "c1c2f91e-0e88-476d-81d6-22290a781c65": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Timi.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "2e34b1c6-9453-4fd0-9db8-859238af62c0": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Toy.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "1c467727-6ed5-4440-804e-d36be25de7da": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Tree.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "1f2be3c4-f6bc-434c-8cc3-b9d1b760016e": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_TreeOld.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "7cced6f4-0b99-46b2-9c85-df9e7a73e6ce": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_TRexGreen.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "4bc89c03-318e-45ae-b6ba-051c276df741": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Tshirt.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "ac6114d8-8e04-4bbc-ab88-078d242f1653": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Turtle.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "7eb59b74-88d0-442a-a596-58485a14ead6": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_TwoTree.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "a42924ef-4c43-4ec7-b6fd-40ca64f2efcd": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_UkuleleFH.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "b106bdad-6fc2-4774-b87b-5f0d823522f4": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_UmbrellaClose.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "9f8ff485-6216-4ba5-bae5-88e1c49689b4": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_VikingsHelmet.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "89ca34c3-09d4-4ebe-8581-041714a8a768": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_Watermelon.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "90441fe4-f114-4572-9ae0-19619f5b204b": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_WoolBalls.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "f3f4407d-8c54-4351-8667-d673c179f610": {
+    "url": "db://assets/resources/arrow-puzzle/config/A_World2ndVersion.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "ded22c51-181a-4b24-b579-2f3aec6908cf": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_132Cake.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "71a49d10-636d-4d1e-a575-e0e5187a2c6b": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_41BlueBig5.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "64f6d520-ccfb-43ae-a282-34c29254c57f": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_54sOrganic4.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "14de6220-b9c5-4f2d-8061-968cb6512368": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_A_JobaFul9.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "8317abf1-4f0e-4677-ba1a-cd13c65b52c0": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_A_Organic6.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "94ee4e96-e8bb-47bf-8dd4-270f81ee9628": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_BigFrog7.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "efe2dc39-0d80-4efa-964a-83e5adef9f42": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_BigSquareOrganic18.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "fe6190e5-2d23-4315-9490-eaa28c9a8498": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_DoubleCircleOrganic19.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "e0a28218-80c6-48fa-963b-9fc21812c7cb": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_FahimOrganic14.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "c9da0ef9-cca9-4caf-8918-6db1387d12e7": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_KettleBig1.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "147779dc-94eb-4240-86c9-93fa7c3c3ee4": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_OctopusBig2.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "d901bdfd-bfe1-45ab-974b-9eaf59a2a69e": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_Old_Organic12.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "4e2ee2f1-2e4c-45f4-a946-7e3426285e55": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_OpuSoapBubble.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "a0a501b2-babe-4f91-be0e-cca8f5f039a6": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_Organic10.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "6fded8b4-74a1-47ff-b0d9-e4cb3e1bed35": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_Organic100_15.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "eb42a6ac-b440-4fcc-ba6b-8ace474c4656": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_Organic13.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "4fc4475f-5544-4219-b3b5-9933b0add701": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_Organic16.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "ebc55d51-ce59-4ee3-ae82-d670afdc29ed": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_Organic3.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "187a285c-c84f-4384-94e2-5b2e09500f0e": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_Organic97_8.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "835b6ffc-b3b1-4e18-9d62-63bdd5752402": {
+    "url": "db://assets/resources/arrow-puzzle/config/CH_TriangleOrganic20.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "8c8fdc21-c1ae-4a3c-889b-d8d45a291fb4": {
+    "url": "db://assets/resources/arrow-puzzle/config/colors.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "9fdb35e9-3aec-4b22-befd-a8d3d4bf5f9b": {
+    "url": "db://assets/resources/arrow-puzzle/config/level-color.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "e8c3ac5c-ff9c-4187-b978-05e3c63e019b": {
+    "url": "db://assets/resources/arrow-puzzle/config/level.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "7b8ecfdd-01d3-41ec-9024-832c235e652f": {
+    "url": "db://assets/resources/arrow-puzzle/config/tip-data.json",
+    "value": {},
+    "versionCode": 1
+  },
+  "2a43d08e-c0cf-416f-9df6-352ded2b6338": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_covered.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "978c6dab-658b-467a-bd7a-41d9a00466a9": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_exploded.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "9181d9df-bcc3-4bd2-8d8c-8eb4c5fb80fb": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_flag.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "9fe8c554-be73-425f-9e41-1c8954420c2f": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_mine.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "d6256268-9d22-4673-9dec-19e51c3275ea": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_opened.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "2a43d08e-c0cf-416f-9df6-352ded2b6338@6c48a": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_covered.png@6c48a",
+    "value": {
+      "depends": [
+        "2a43d08e-c0cf-416f-9df6-352ded2b6338"
+      ]
+    },
+    "versionCode": 1
+  },
+  "978c6dab-658b-467a-bd7a-41d9a00466a9@6c48a": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_exploded.png@6c48a",
+    "value": {
+      "depends": [
+        "978c6dab-658b-467a-bd7a-41d9a00466a9"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9181d9df-bcc3-4bd2-8d8c-8eb4c5fb80fb@6c48a": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_flag.png@6c48a",
+    "value": {
+      "depends": [
+        "9181d9df-bcc3-4bd2-8d8c-8eb4c5fb80fb"
+      ]
+    },
+    "versionCode": 1
+  },
+  "2a43d08e-c0cf-416f-9df6-352ded2b6338@f9941": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_covered.png@f9941",
+    "value": {
+      "depends": [
+        "2a43d08e-c0cf-416f-9df6-352ded2b6338@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "b0cafd66-a089-46c3-8c9b-830a4f972331": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_pressed.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "d6256268-9d22-4673-9dec-19e51c3275ea@6c48a": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_opened.png@6c48a",
+    "value": {
+      "depends": [
+        "d6256268-9d22-4673-9dec-19e51c3275ea"
+      ]
+    },
+    "versionCode": 1
+  },
+  "9fe8c554-be73-425f-9e41-1c8954420c2f@6c48a": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_mine.png@6c48a",
+    "value": {
+      "depends": [
+        "9fe8c554-be73-425f-9e41-1c8954420c2f"
+      ]
+    },
+    "versionCode": 1
+  },
+  "978c6dab-658b-467a-bd7a-41d9a00466a9@f9941": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_exploded.png@f9941",
+    "value": {
+      "depends": [
+        "978c6dab-658b-467a-bd7a-41d9a00466a9@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "47eef80a-a37e-4b55-b92a-ce8e2e70c6cd": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_wrong_flag.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "9181d9df-bcc3-4bd2-8d8c-8eb4c5fb80fb@f9941": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_flag.png@f9941",
+    "value": {
+      "depends": [
+        "9181d9df-bcc3-4bd2-8d8c-8eb4c5fb80fb@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "66a39138-09f7-4bc9-a1ee-3d1dfa6e4969": {
+    "url": "db://assets/resources/minesweeper/Face/face_fail.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "d6256268-9d22-4673-9dec-19e51c3275ea@f9941": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_opened.png@f9941",
+    "value": {
+      "depends": [
+        "d6256268-9d22-4673-9dec-19e51c3275ea@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "43a4d326-04a3-4923-9a17-4a8f63fbd08f": {
+    "url": "db://assets/resources/minesweeper/Face/face_normal.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "9fe8c554-be73-425f-9e41-1c8954420c2f@f9941": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_mine.png@f9941",
+    "value": {
+      "depends": [
+        "9fe8c554-be73-425f-9e41-1c8954420c2f@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d6ad1557-3da3-494e-8ad9-f0c03d4500f5": {
+    "url": "db://assets/resources/minesweeper/Face/face_win.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "b0cafd66-a089-46c3-8c9b-830a4f972331@6c48a": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_pressed.png@6c48a",
+    "value": {
+      "depends": [
+        "b0cafd66-a089-46c3-8c9b-830a4f972331"
+      ]
+    },
+    "versionCode": 1
+  },
+  "47eef80a-a37e-4b55-b92a-ce8e2e70c6cd@6c48a": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_wrong_flag.png@6c48a",
+    "value": {
+      "depends": [
+        "47eef80a-a37e-4b55-b92a-ce8e2e70c6cd"
+      ]
+    },
+    "versionCode": 1
+  },
+  "b0cafd66-a089-46c3-8c9b-830a4f972331@f9941": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_pressed.png@f9941",
+    "value": {
+      "depends": [
+        "b0cafd66-a089-46c3-8c9b-830a4f972331@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8282c100-f60d-4b55-a818-48f010477388": {
+    "url": "db://assets/resources/minesweeper/Hint/hint_mine.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "43a4d326-04a3-4923-9a17-4a8f63fbd08f@6c48a": {
+    "url": "db://assets/resources/minesweeper/Face/face_normal.png@6c48a",
+    "value": {
+      "depends": [
+        "43a4d326-04a3-4923-9a17-4a8f63fbd08f"
+      ]
+    },
+    "versionCode": 1
+  },
+  "47eef80a-a37e-4b55-b92a-ce8e2e70c6cd@f9941": {
+    "url": "db://assets/resources/minesweeper/Cell/cell_wrong_flag.png@f9941",
+    "value": {
+      "depends": [
+        "47eef80a-a37e-4b55-b92a-ce8e2e70c6cd@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "668f36c8-ba74-47c6-8b04-540e12e5d30d": {
+    "url": "db://assets/resources/minesweeper/Hint/hint_risk.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "43a4d326-04a3-4923-9a17-4a8f63fbd08f@f9941": {
+    "url": "db://assets/resources/minesweeper/Face/face_normal.png@f9941",
+    "value": {
+      "depends": [
+        "43a4d326-04a3-4923-9a17-4a8f63fbd08f@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "66a39138-09f7-4bc9-a1ee-3d1dfa6e4969@6c48a": {
+    "url": "db://assets/resources/minesweeper/Face/face_fail.png@6c48a",
+    "value": {
+      "depends": [
+        "66a39138-09f7-4bc9-a1ee-3d1dfa6e4969"
+      ]
+    },
+    "versionCode": 1
+  },
+  "885bd605-2db3-4cb8-a052-f31396b1d930": {
+    "url": "db://assets/resources/minesweeper/Hint/hint_safe.png",
+    "value": {},
+    "versionCode": 1
+  },
+  "d6ad1557-3da3-494e-8ad9-f0c03d4500f5@6c48a": {
+    "url": "db://assets/resources/minesweeper/Face/face_win.png@6c48a",
+    "value": {
+      "depends": [
+        "d6ad1557-3da3-494e-8ad9-f0c03d4500f5"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8282c100-f60d-4b55-a818-48f010477388@6c48a": {
+    "url": "db://assets/resources/minesweeper/Hint/hint_mine.png@6c48a",
+    "value": {
+      "depends": [
+        "8282c100-f60d-4b55-a818-48f010477388"
+      ]
+    },
+    "versionCode": 1
+  },
+  "66a39138-09f7-4bc9-a1ee-3d1dfa6e4969@f9941": {
+    "url": "db://assets/resources/minesweeper/Face/face_fail.png@f9941",
+    "value": {
+      "depends": [
+        "66a39138-09f7-4bc9-a1ee-3d1dfa6e4969@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "8282c100-f60d-4b55-a818-48f010477388@f9941": {
+    "url": "db://assets/resources/minesweeper/Hint/hint_mine.png@f9941",
+    "value": {
+      "depends": [
+        "8282c100-f60d-4b55-a818-48f010477388@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "668f36c8-ba74-47c6-8b04-540e12e5d30d@6c48a": {
+    "url": "db://assets/resources/minesweeper/Hint/hint_risk.png@6c48a",
+    "value": {
+      "depends": [
+        "668f36c8-ba74-47c6-8b04-540e12e5d30d"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d6ad1557-3da3-494e-8ad9-f0c03d4500f5@f9941": {
+    "url": "db://assets/resources/minesweeper/Face/face_win.png@f9941",
+    "value": {
+      "depends": [
+        "d6ad1557-3da3-494e-8ad9-f0c03d4500f5@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "885bd605-2db3-4cb8-a052-f31396b1d930@6c48a": {
+    "url": "db://assets/resources/minesweeper/Hint/hint_safe.png@6c48a",
+    "value": {
+      "depends": [
+        "885bd605-2db3-4cb8-a052-f31396b1d930"
+      ]
+    },
+    "versionCode": 1
+  },
+  "668f36c8-ba74-47c6-8b04-540e12e5d30d@f9941": {
+    "url": "db://assets/resources/minesweeper/Hint/hint_risk.png@f9941",
+    "value": {
+      "depends": [
+        "668f36c8-ba74-47c6-8b04-540e12e5d30d@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "885bd605-2db3-4cb8-a052-f31396b1d930@f9941": {
+    "url": "db://assets/resources/minesweeper/Hint/hint_safe.png@f9941",
+    "value": {
+      "depends": [
+        "885bd605-2db3-4cb8-a052-f31396b1d930@6c48a"
+      ]
+    },
+    "versionCode": 1
+  }
+}

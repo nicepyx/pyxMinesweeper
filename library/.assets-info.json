@@ -1,0 +1,174 @@
+{
+  "version": "1.0.1",
+  "map": {
+    "minesweeper": {
+      "time": 1786506662437.5142,
+      "uuid": "f555041e-ff3b-4ccf-abdd-9b92f60b572f"
+    },
+    "resources": {
+      "time": 1788144501553.4114,
+      "uuid": "21c2f25b-ffea-4340-8a9d-6fc92cab4661"
+    },
+    "scenes": {
+      "time": 1786501749759.1345,
+      "uuid": "cb391aa7-c246-403b-9ee5-cda315ea7daa"
+    },
+    "scripts": {
+      "time": 1788144508834.1804,
+      "uuid": "641ab41b-b129-4f3a-a2fa-cc78d346aafa"
+    },
+    "minesweeper\\Cell": {
+      "time": 1786506662443.809,
+      "uuid": "674761d6-a02f-4073-9a5c-8c74ec9a1d46"
+    },
+    "minesweeper\\Face": {
+      "time": 1786506662435.5127,
+      "uuid": "d51993aa-4a23-4bf6-8ff6-e39e6dbce22f"
+    },
+    "minesweeper\\Hint": {
+      "time": 1786506662425.513,
+      "uuid": "775fce87-d569-4d74-8e57-73974bde3912"
+    },
+    "scripts\\minesweeper": {
+      "time": 1788144484123.2192,
+      "uuid": "f04c4977-ee54-459c-84d1-27500fd1a179"
+    },
+    "scripts\\LoadingScene.ts": {
+      "time": 1788144198579.281,
+      "uuid": "b1aafa0e-6c92-49a2-829e-5ff85cb9d945"
+    },
+    "scripts\\minesweeper\\MineSweeperGame.ts": {
+      "time": 1786515012918.72,
+      "uuid": "bc3f9b97-e16e-4c45-9634-9117b9bc7002"
+    },
+    "minesweeper.meta": {
+      "time": 1786506005663.2563
+    },
+    "resources.meta": {
+      "time": 1786505823994.2407
+    },
+    "scenes.meta": {
+      "time": 1786501747492.5752
+    },
+    "scripts.meta": {
+      "time": 1786501754165.9507
+    },
+    "minesweeper\\Cell.meta": {
+      "time": 1786506662478.4492
+    },
+    "minesweeper\\Face.meta": {
+      "time": 1786506662458.6006
+    },
+    "minesweeper\\Hint.meta": {
+      "time": 1786506662432.5117
+    },
+    "scripts\\minesweeper.meta": {
+      "time": 1786504151055.6306
+    },
+    "scripts\\LoadingScene.ts.meta": {
+      "time": 1786501764863.17
+    },
+    "scripts\\minesweeper\\MineSweeperGame.ts.meta": {
+      "time": 1786504151067.8052
+    },
+    "scenes\\LoadingScene.scene": {
+      "time": 1788144624467.3247,
+      "uuid": "0edb2818-9eb4-4d9a-8830-bf685f7922f7"
+    },
+    "minesweeper\\Cell\\cell_covered.png": {
+      "time": 1786506630097.9817,
+      "uuid": "d82b90e2-b350-462c-93cd-9e7de9a83422"
+    },
+    "minesweeper\\Cell\\cell_exploded.png": {
+      "time": 1786506630083.012,
+      "uuid": "766d0c59-4b27-429a-8171-f0054b8a3eee"
+    },
+    "minesweeper\\Cell\\cell_flag.png": {
+      "time": 1786506630066.5051,
+      "uuid": "19083db7-5c28-41a1-96fc-5ca61a6d2a83"
+    },
+    "minesweeper\\Cell\\cell_mine.png": {
+      "time": 1786506630089.069,
+      "uuid": "8d227db6-4b6e-40ac-906e-306edba91345"
+    },
+    "minesweeper\\Cell\\cell_opened.png": {
+      "time": 1786506630071.5002,
+      "uuid": "d05c3a80-b4c9-4cd4-aab9-a60a12ba6fe2"
+    },
+    "minesweeper\\Cell\\cell_pressed.png": {
+      "time": 1786506630060.4973,
+      "uuid": "ffebb60b-dc81-418c-9a8f-621241a75857"
+    },
+    "minesweeper\\Cell\\cell_wrong_flag.png": {
+      "time": 1786506630078.4995,
+      "uuid": "d80705f1-8e5c-43ec-b9cd-f3c6569e4add"
+    },
+    "minesweeper\\Face\\face_fail.png": {
+      "time": 1786506630107.4778,
+      "uuid": "9c4ccdff-5267-4be2-b5c4-e1cdd826db51"
+    },
+    "minesweeper\\Face\\face_normal.png": {
+      "time": 1786506630118.672,
+      "uuid": "e580743f-ffaf-4e69-b7ab-47997653bc3a"
+    },
+    "minesweeper\\Face\\face_win.png": {
+      "time": 1786506630113.2744,
+      "uuid": "bf8940a0-0501-42e6-bb7f-f93f5e01af93"
+    },
+    "minesweeper\\Hint\\hint_mine.png": {
+      "time": 1786506630187.0923,
+      "uuid": "034629c9-0ad5-4986-8228-ccbd15d25890"
+    },
+    "minesweeper\\Hint\\hint_risk.png": {
+      "time": 1786506630193.521,
+      "uuid": "1e1ae1bd-9106-417f-99be-0b098066ac98"
+    },
+    "minesweeper\\Hint\\hint_safe.png": {
+      "time": 1786506630182.093,
+      "uuid": "237d40d8-222b-4f3e-ba5a-37a197106f86"
+    },
+    "scenes\\LoadingScene.scene.meta": {
+      "time": 1786501722928.5056
+    },
+    "minesweeper\\Cell\\cell_mine.png.meta": {
+      "time": 1786506662553.0427
+    },
+    "minesweeper\\Cell\\cell_flag.png.meta": {
+      "time": 1786506662546.5076
+    },
+    "minesweeper\\Cell\\cell_covered.png.meta": {
+      "time": 1786506662529.4314
+    },
+    "minesweeper\\Cell\\cell_exploded.png.meta": {
+      "time": 1786506662543.5066
+    },
+    "minesweeper\\Cell\\cell_opened.png.meta": {
+      "time": 1786506662566.062
+    },
+    "minesweeper\\Cell\\cell_pressed.png.meta": {
+      "time": 1786506662564.7834
+    },
+    "minesweeper\\Cell\\cell_wrong_flag.png.meta": {
+      "time": 1786506662575.9119
+    },
+    "minesweeper\\Face\\face_normal.png.meta": {
+      "time": 1786506662488.9663
+    },
+    "minesweeper\\Face\\face_fail.png.meta": {
+      "time": 1786506662477.8818
+    },
+    "minesweeper\\Hint\\hint_mine.png.meta": {
+      "time": 1786506662457.1145
+    },
+    "minesweeper\\Face\\face_win.png.meta": {
+      "time": 1786506662518.1406
+    },
+    "minesweeper\\Hint\\hint_risk.png.meta": {
+      "time": 1786506662462.2993
+    },
+    "minesweeper\\Hint\\hint_safe.png.meta": {
+      "time": 1786506662459.6118
+    }
+  },
+  "missing": {}
+}
