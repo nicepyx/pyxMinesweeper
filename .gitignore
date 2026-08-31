@@ -1,0 +1,14 @@
+# Cocos Creator generated caches and local editor state
+library/
+temp/
+local/
+profiles/
+.creator/
+
+# Build outputs
+build/
+native/
+
+# Operating system and log files
+.DS_Store
+*.log
