@@ -13,7 +13,7 @@ export interface MineActionResult {
     readonly gameState: MineGameState;
 
     /** 踩雷时被打开的雷格；正常操作时为 null。 */
-    readonly explodedCell: Readonly<MineCell> | null;
+    readonly explodedCell: Readonly<MineCell>;
 
     /** 失败后 UI 应显示的其他雷格，不包含 explodedCell。 */
     readonly revealedMines: readonly Readonly<MineCell>[];

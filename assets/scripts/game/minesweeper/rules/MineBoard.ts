@@ -262,7 +262,7 @@ export class MineBoard {
     private createActionResult(
         openedCells: readonly MineCell[] = [],
         changedCells: readonly MineCell[] = [],
-        explodedCell: MineCell | null = null,
+        explodedCell: MineCell = null,
         revealedMines: readonly MineCell[] = [],
         wrongFlags: readonly MineCell[] = [],
     ): MineActionResult {

@@ -14,19 +14,19 @@ export type MineGameRestartHandler = () => void;
 export class MineGameHud extends Component {
     /** 显示剩余可插旗数量的文本，例如 "010"。 */
     @property(Label)
-    public remainingMineLabel: Label | null = null;
+    public remainingMineLabel: Label = null;
 
     /** 显示本局已用秒数的文本，例如 "000"。 */
     @property(Label)
-    public timerLabel: Label | null = null;
+    public timerLabel: Label = null;
 
     /** 显示准备中、进行中、胜利或失败的文本。 */
     @property(Label)
-    public stateLabel: Label | null = null;
+    public stateLabel: Label = null;
 
     /** 点击后重新开始当前难度的按钮。 */
     @property(Button)
-    public restartButton: Button | null = null;
+    public restartButton: Button = null;
 
     /** 本局累计经过的完整秒数。 */
     private elapsedSeconds = 0;
@@ -38,7 +38,7 @@ export class MineGameHud extends Component {
     private isTimerRunning = false;
 
     /** MineGameScreen 注册的重开回调。 */
-    private restartHandler: MineGameRestartHandler | null = null;
+    private restartHandler: MineGameRestartHandler = null;
 
     /** 绑定按钮事件。按钮节点销毁时会在 onDestroy 中对称移除。 */
     protected onLoad(): void {
@@ -77,7 +77,7 @@ export class MineGameHud extends Component {
     }
 
     /** 设置重开操作的处理者。传入 null 可解除绑定。 */
-    public setRestartHandler(handler: MineGameRestartHandler | null): void {
+    public setRestartHandler(handler: MineGameRestartHandler): void {
         this.restartHandler = handler;
     }
 

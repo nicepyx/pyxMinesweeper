@@ -2,12 +2,12 @@
   "ver": "1.1.50",
   "importer": "prefab",
   "imported": true,
-  "uuid": "20ab5594-d235-40a4-926b-b52de2e61a31",
+  "uuid": "bda57c44-d72a-498a-a106-11ac67dd8e24",
   "files": [
     ".json"
   ],
   "subMetas": {},
   "userData": {
-    "syncNodeName": "mineSweeperGame"
+    "syncNodeName": "LoadingPanel"
   }
 }

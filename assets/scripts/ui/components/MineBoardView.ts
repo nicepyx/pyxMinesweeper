@@ -15,7 +15,7 @@ export type MineCellProvider = (row: number, col: number) => Readonly<MineCell>;
 export class MineBoardView extends Component {
     /** 每个棋盘位置都将实例化这个格子预制体。 */
     @property(Prefab)
-    public cellPrefab: Prefab | null = null;
+    public cellPrefab: Prefab = null;
 
     /** 相邻格子边缘之间的间距，单位为设计分辨率像素。 */
     @property

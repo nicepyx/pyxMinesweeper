@@ -16,11 +16,11 @@ const { ccclass, property } = _decorator;
 export class MineGameScreen extends Component {
     /** 承载 MineCell 实例的棋盘视图组件。 */
     @property(MineBoardView)
-    public boardView: MineBoardView | null = null;
+    public boardView: MineBoardView = null;
 
     /** 显示剩余雷数、计时、状态和重开按钮的顶部 HUD。 */
     @property(MineGameHud)
-    public gameHud: MineGameHud | null = null;
+    public gameHud: MineGameHud = null;
 
     /** 初始难度的行数。以后难度选择界面会通过 startNewGame 传入其他配置。 */
     @property
@@ -35,7 +35,7 @@ export class MineGameScreen extends Component {
     public initialMineCount = 10;
 
     /** 当前界面持有的纯规则控制器。 */
-    private controller: MineGameController | null = null;
+    private controller: MineGameController = null;
 
     /** 场景启动时创建默认难度的一局扫雷。 */
     protected start(): void {

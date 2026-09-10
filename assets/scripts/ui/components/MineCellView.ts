@@ -1,4 +1,4 @@
-import { _decorator, Component, EventMouse, EventTouch, Label, Node, Sprite, SpriteFrame } from "cc";
+import { _decorator, Color, Component, EventMouse, EventTouch, Label, Node, Sprite, SpriteFrame } from "cc";
 import { MineCell, MineCellState } from "../../game/minesweeper/model/MineCell";
 const { ccclass, property } = _decorator;
 
@@ -17,41 +17,54 @@ export type MineCellInputHandler = (row: number, col: number, inputType: MineCel
  */
 @ccclass("MineCellView")
 export class MineCellView extends Component {
+    /** 经典扫雷数字颜色。数组下标与相邻地雷数保持一致。 */
+    private static readonly mineCountColors: readonly Color[] = [
+        new Color(255, 255, 255), // 0：不显示数字。
+        new Color(0, 0, 255), // 1：蓝色。
+        new Color(0, 128, 0), // 2：绿色。
+        new Color(255, 0, 0), // 3：红色。
+        new Color(0, 0, 128), // 4：深蓝色。
+        new Color(128, 0, 0), // 5：栗红色。
+        new Color(0, 128, 128), // 6：青绿色。
+        new Color(0, 0, 0), // 7：黑色。
+        new Color(128, 128, 128), // 8：灰色。
+    ];
+
     /** 用于显示覆盖格、旗帜和雷等图片的 Sprite。 */
     @property(Sprite)
-    public cellSprite: Sprite | null = null;
+    public cellSprite: Sprite = null;
 
     /** 用于显示已打开安全格数字的 Label。 */
     @property(Label)
-    public numberLabel: Label | null = null;
+    public numberLabel: Label = null;
 
     @property(SpriteFrame)
     /** 普通覆盖格图片。 */
-    public coveredFrame: SpriteFrame | null = null;
+    public coveredFrame: SpriteFrame = null;
 
     @property(SpriteFrame)
     /** 玩家按住覆盖格时显示的反馈图片。 */
-    public pressedFrame: SpriteFrame | null = null;
+    public pressedFrame: SpriteFrame = null;
 
     @property(SpriteFrame)
     /** 安全格被打开后的底图。数字由 numberLabel 显示。 */
-    public openedFrame: SpriteFrame | null = null;
+    public openedFrame: SpriteFrame = null;
 
     @property(SpriteFrame)
     /** 已插旗格的图片。 */
-    public flagFrame: SpriteFrame | null = null;
+    public flagFrame: SpriteFrame = null;
 
     @property(SpriteFrame)
     /** 失败结算时，未被踩中的雷格图片。 */
-    public mineFrame: SpriteFrame | null = null;
+    public mineFrame: SpriteFrame = null;
 
     @property(SpriteFrame)
     /** 玩家实际踩中的雷格图片。 */
-    public explodedFrame: SpriteFrame | null = null;
+    public explodedFrame: SpriteFrame = null;
 
     @property(SpriteFrame)
     /** 失败结算时，插在安全格上的错误旗帜图片。 */
-    public wrongFlagFrame: SpriteFrame | null = null;
+    public wrongFlagFrame: SpriteFrame = null;
 
     /** 移动端长按多久视为插旗，而不是普通开格。单位：秒。 */
     private static readonly longPressDuration = 0.45;
@@ -61,10 +74,10 @@ export class MineCellView extends Component {
     private col = -1;
 
     /** 最近一次用于刷新显示的规则格子数据。 */
-    private currentCell: Readonly<MineCell> | null = null;
+    private currentCell: Readonly<MineCell> = null;
 
     /** 上层 MineBoardView 设置的输入回调。 */
-    private inputHandler: MineCellInputHandler | null = null;
+    private inputHandler: MineCellInputHandler = null;
 
     /** 当前是否正在显示按下反馈。 */
     private isPressed = false;
@@ -99,7 +112,7 @@ export class MineCellView extends Component {
     }
 
     /** 注册输入回调。传入 null 可解除绑定。 */
-    public setInputHandler(handler: MineCellInputHandler | null): void {
+    public setInputHandler(handler: MineCellInputHandler): void {
         this.inputHandler = handler;
     }
 
@@ -222,12 +235,14 @@ export class MineCellView extends Component {
         const shouldShowNumber = adjacentMineCount > 0;
         this.numberLabel.node.active = shouldShowNumber;
         this.numberLabel.string = shouldShowNumber ? adjacentMineCount.toString() : "";
+        this.numberLabel.color = MineCellView.mineCountColors[adjacentMineCount] ?? Color.WHITE;
     }
 
     private hideNumber(): void {
         if (this.numberLabel !== null) {
             this.numberLabel.node.active = false;
             this.numberLabel.string = "";
+            this.numberLabel.color = Color.WHITE;
         }
     }
 
@@ -260,7 +275,7 @@ export class MineCellView extends Component {
         this.unschedule(this.triggerLongPress);
     }
 
-    private setSpriteFrame(frame: SpriteFrame | null, propertyName: string): void {
+    private setSpriteFrame(frame: SpriteFrame, propertyName: string): void {
         if (this.cellSprite === null) {
             console.error("[MineCellView] cellSprite has not been assigned in the Inspector.");
             return;
