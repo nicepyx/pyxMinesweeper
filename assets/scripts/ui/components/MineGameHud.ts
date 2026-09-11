@@ -40,13 +40,16 @@ export class MineGameHud extends Component {
     /** MineGameScreen 注册的重开回调。 */
     private restartHandler: MineGameRestartHandler = null;
 
-    /** 绑定按钮事件。按钮节点销毁时会在 onDestroy 中对称移除。 */
-    protected onLoad(): void {
-        this.restartButton?.node.on(Button.EventType.CLICK, this.handleRestartClick, this);
+    /** 组件启用时绑定按钮事件。 */
+    protected onEnable(): void {
+        const restartButtonNode = this.restartButton?.node;
+        restartButtonNode?.on(Button.EventType.CLICK, this.handleRestartClick, this);
     }
 
-    protected onDestroy(): void {
-        this.restartButton?.node.off(Button.EventType.CLICK, this.handleRestartClick, this);
+    /** 组件停用时解除按钮事件，避免销毁阶段访问已经失效的子节点。 */
+    protected onDisable(): void {
+        const restartButtonNode = this.restartButton?.node;
+        restartButtonNode?.off(Button.EventType.CLICK, this.handleRestartClick, this);
     }
 
     /**

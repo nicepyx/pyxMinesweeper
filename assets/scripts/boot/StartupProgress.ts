@@ -8,7 +8,7 @@ export type StartupProgressHandler = (progress: number) => void;
  * 本类只负责进度计算，不负责执行具体的加载或初始化任务。
  */
 export class StartupProgress {
-    /** app_main Bundle 及其必要资源的加载进度。 */
+    /** app_init Bundle 及其必要资源的加载进度。 */
     private assetProgress = 0;
 
     /** AppInitializer 中各项启动任务的完成进度。 */

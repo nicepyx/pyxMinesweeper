@@ -37,6 +37,20 @@ export class MineGameScreen extends Component {
     /** 当前界面持有的纯规则控制器。 */
     private controller: MineGameController = null;
 
+    /**
+     * 动态实例化入口预制体时，嵌套 Prefab 的组件引用可能没有写入外层序列化字段。
+     * Inspector 已绑定时保留原值，否则从当前入口节点的子树中自动查找。
+     */
+    protected onLoad(): void {
+        if (this.boardView === null) {
+            this.boardView = this.node.getComponentInChildren(MineBoardView);
+        }
+
+        if (this.gameHud === null) {
+            this.gameHud = this.node.getComponentInChildren(MineGameHud);
+        }
+    }
+
     /** 场景启动时创建默认难度的一局扫雷。 */
     protected start(): void {
         this.gameHud?.setRestartHandler(this.handleRestartRequest);
@@ -49,7 +63,7 @@ export class MineGameScreen extends Component {
      */
     public startNewGame(config: MineGameConfig = this.getInitialConfig()): void {
         if (this.boardView === null) {
-            console.error("[MineGameScreen] boardView has not been assigned in the Inspector.");
+            console.error("[MineGameScreen] MineBoardView was not found in the game prefab.");
             return;
         }
 
