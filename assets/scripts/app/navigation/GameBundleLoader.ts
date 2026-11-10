@@ -24,6 +24,10 @@ const gameBundleDefinitions: Readonly<Record<GameId, GameBundleDefinition>> = {
         bundleName: "minesweeper",
         entryPrefabPath: "prefabs/MineGameScreen",
     },
+    [GameId.SuperRacers]: {
+        bundleName: "superRacers",
+        entryPrefabPath: "prefabs/RacersScreen",
+    },
 };
 
 /** 按 GameId 加载玩法 Bundle，并合并同一玩法的重复加载请求。 */

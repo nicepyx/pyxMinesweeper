@@ -5,4 +5,6 @@
 export enum GameId {
     /** 扫雷玩法，同时对应默认 Bundle 名 minesweeper。 */
     Minesweeper = "minesweeper",
+    /** 赛车玩法，同时对应默认 Bundle 名 superRacers。 */
+    SuperRacers = "superRacers",
 }
